@@ -1,0 +1,10 @@
+St
+Ave
+Rd
+Blvd
+Dr
+Ct
+Ln
+Way
+Pkwy
+Hwy
